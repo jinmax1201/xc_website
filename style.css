@@ -111,6 +111,47 @@ main {
   border-radius: 999px;
 }
 
+.services-title {
+  margin-top: 64px;
+}
+
+.services {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.service-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 32px 24px;
+  text-align: center;
+  box-shadow: 0 6px 24px rgba(75, 29, 149, 0.08);
+  border-top: 4px solid #7b3fe4;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 32px rgba(75, 29, 149, 0.16);
+}
+
+.service-icon {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.service-card h3 {
+  font-size: 19px;
+  color: #2d1b4e;
+  margin-bottom: 8px;
+}
+
+.service-card p {
+  font-size: 15px;
+  color: #5b4a78;
+}
+
 .news-title {
   margin-top: 64px;
 }
@@ -317,6 +358,10 @@ footer {
   }
 
   .team {
+    grid-template-columns: 1fr;
+  }
+
+  .services {
     grid-template-columns: 1fr;
   }
 
